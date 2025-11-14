@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmyny_dev_docs=self.webpackChunkmyny_dev_docs||[]).push([[1903],{1912:s=>{s.exports=JSON.parse('{"blogBasePath":"/myny-dev-docs/blog","blogTitle":"Blog","authorsListPath":"/myny-dev-docs/blog/authors"}')}}]);
