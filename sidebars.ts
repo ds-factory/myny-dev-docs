@@ -14,5 +14,17 @@ export const sidebars = {
         'projects/ds'
       ],
     },
+    {
+      type: 'category',
+      label: 'API — Referência',
+      items: [
+        'api/overview',
+        'api/auth',
+        'api/public',
+        'api/provider',
+        'api/admin-ds-user',
+        'api/admin-super-user',
+      ],
+    },
   ],
 };
